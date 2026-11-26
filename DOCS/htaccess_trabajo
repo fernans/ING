@@ -1,0 +1,8 @@
+RewriteEngine On
+RewriteCond %{REMOTE_ADDR} !^(37.15.24.237|83.39.229.51)
+RewriteRule .$ /
+
+Order deny,allow
+Deny from all
+Allow from 83.39.229.51 #cubensis
+Allow from 37.15.24.237 #fernans

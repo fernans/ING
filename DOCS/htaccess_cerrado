@@ -1,0 +1,6 @@
+RewriteEngine On
+RewriteRule .$ /
+
+Order deny,allow
+Deny from all
+
